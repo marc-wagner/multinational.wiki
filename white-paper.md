@@ -5,7 +5,7 @@ a lucky few found peace in action
 many others feel powerless dispair
 This organization is for the latter.
 
-Please read the testimonials of current members.
+Please read the [testimonials](https://github.com/marc-wagner/multinational/wiki/testimonials) of current members.
 
 # now is the time
 
