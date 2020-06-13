@@ -1,9 +1,9 @@
 # beginning
 
-> humans round the world wish change for better
-> a lucky few found peace in action 
-> many others feel powerless dispair
-> This organization is for the latter.
+humans round the world wish change for better
+a lucky few found peace in action 
+many others feel powerless dispair
+This organization is for the latter.
 
 Please read the testimonials of current members.
 
