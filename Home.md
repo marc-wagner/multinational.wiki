@@ -1,7 +1,7 @@
 # getting started
 
 read this manual 
-
+  
 deide if you sign up
 
 set your promises
