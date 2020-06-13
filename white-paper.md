@@ -1,6 +1,6 @@
 # beginning
 
-humans round the world wish change for better
+# humans round the world wish change for better
 
 a lucky few found peace in action 
 many others feel powerless dispair
@@ -22,14 +22,19 @@ This is based on beliefs:
 these beliefs hold less now than ever before in human history. with worldwide internet access
     education and information are more available than ever.
     decisions can be taken, delegated and checked by a massive amount of people
+so now a new power structure is possible
 
-the internet depends on technoogies that consume a lot of natural ressources.
+running the internet consumes a lot of scarce natural resources.
+it may not be around forever
 
 
 
+but as many leaked or declassified historical documents show: concentration of power is fertile ground
+for corruption, conflict and greed.
 
 
-law
+
+# law
 
 
 
